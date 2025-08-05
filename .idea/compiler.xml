@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile default="true" name="Default" enabled="true" />
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+      </profile>
+      <profile name="Annotation profile for ThemeBasedProject" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.36/lombok-1.18.36.jar" />
+        </processorPath>
+        <module name="TxnService" />
+        <module name="UserService" />
+        <module name="NotificationService" />
+        <module name="WalletService" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="ThemeBasedProject (1)" target="23" />
+      <module name="ThemeBasedProject (2)" target="23" />
+      <module name="ThemeBasedProject (3)" target="23" />
+      <module name="ThemeBasedProject (4)" target="23" />
+      <module name="Utilities" target="23" />
+    </bytecodeTargetLevel>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="NotificationService" options="-parameters" />
+      <module name="ThemeBasedProject (1)" options="-parameters" />
+      <module name="ThemeBasedProject (2)" options="-parameters" />
+      <module name="ThemeBasedProject (3)" options="-parameters" />
+      <module name="ThemeBasedProject (4)" options="-parameters" />
+      <module name="TxnService" options="-parameters" />
+      <module name="UserService" options="-parameters" />
+      <module name="WalletService" options="-parameters" />
+    </option>
+  </component>
+</project>

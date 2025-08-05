@@ -1,0 +1,13 @@
+com\Project\ThemeBasedProject\Dto\WalletDto.class
+com\Project\ThemeBasedProject\Dto\WalletDto$WalletDtoBuilder.class
+com\Project\ThemeBasedProject\Repo\WalletRepo.class
+com\Project\ThemeBasedProject\Config\CommonConfig.class
+com\Project\ThemeBasedProject\Controller\WalletController.class
+com\Project\ThemeBasedProject\Consumer\KafkaCreatedConsumer.class
+com\Project\ThemeBasedProject\Model\User$UserBuilder.class
+com\Project\ThemeBasedProject\Service\WalletServiceImpl.class
+com\Project\ThemeBasedProject\WalletService.class
+com\Project\ThemeBasedProject\Model\User.class
+com\Project\ThemeBasedProject\Model\Wallet$WalletBuilder.class
+com\Project\ThemeBasedProject\Model\UserType.class
+com\Project\ThemeBasedProject\Model\Wallet.class
